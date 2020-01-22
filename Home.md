@@ -8,5 +8,5 @@ The main features for the candidate are:
 - follow the progress of your application in one same place
 
 The main features for the recruiter are:
-- centralization and aggregation of informations on candidates
-- automated verification of work carried out before training
+- centralization and aggregation of information on candidates
+- automated verification and aggregation of MOOC results performed on annex sites (e.g. CodeCademy, SoloLearn)
