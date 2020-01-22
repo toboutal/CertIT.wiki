@@ -1,1 +1,0 @@
-![](https://github.com/toboutal/CertIT/blob/master/Wiki/Assets/Benchmark.png)
