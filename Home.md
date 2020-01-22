@@ -5,7 +5,7 @@ CertIT is an application manager for IT vocational training. It automates and fa
 
 The main features for the candidate are:
 - apply, transmit the necessary information and document
-- follow the progress of your application in one
+- follow the progress of your application in one same place
 
 The main features for the recruiter are:
 - centralization and aggregation of informations on candidates
